@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Boutique de Bolsos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">BoutiqueB</div>
+    <nav class="nav">
+      <a href="#">Inicio</a>
+      <a href="#">Colección</a>
+      <a href="#">Ofertas</a>
+      <a href="#">Contacto</a>
+    </nav>
+    <div class="actions">
+      <input id="searchInput" placeholder="Buscar bolsos...">
+      <button class="btn">Carrito (0)</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Descubre la nueva colección</h1>
+      <p>Bolsos elegantes para cada ocasión</p>
+      <button class="btn">Ver catálogo</button>
+    </div>
+  </section>
+
+  <!-- Productos -->
+  <main class="container">
+    <h2 class="section-title">Nuestros Productos</h2>
+    <div class="product-grid" id="productGrid">
+      <!-- Producto ejemplo -->
+      <article class="card" data-title="Bolso clásico negro" data-price="120" data-desc="Elegante bolso negro de cuero.">
+        <img src="1.jpg" alt="Bolso negro" class="card-img" onclick="openModal(this)">
+        <h3>Bolso clásico negro</h3>
+        <p class="price">$120.00</p>
+      </article>
+
+      <article class="card" data-title="Bolso beige tote" data-price="95" data-desc="Bolso tote en color beige.">
+        <img src="2.jpg" alt="Bolso beige" class="card-img" onclick="openModal(this)">
+        <h3>Bolso beige tote</h3>
+        <p class="price">$95.00</p>
+      </article>
+
+      <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="3.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="5.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="6.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+      
+      
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+      
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+      
+      
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+
+
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+
+      
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+
+      
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+
+      
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+
+      
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+
+      
+       <article class="card" data-title="Crossbody rojo" data-price="75" data-desc="Bolso crossbody rojo vibrante.">
+        <img src="1.jpg" alt="Bolso rojo" class="card-img" onclick="openModal(this)">
+        <h3>Crossbody rojo</h3>
+        <p class="price">$75.00</p>
+      </article>
+
+
+
+
+
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="year"></span> Boutique de Bolsos · Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modalBackdrop">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="modalBigImg">
+    <div id="caption"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
